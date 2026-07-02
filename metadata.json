@@ -1,0 +1,6 @@
+{
+  "name": "South African Opportunity Matching Platform",
+  "description": "A platform helping South Africans find real economic opportunities (jobs, grants, learnerships, bursaries) by pairing them with local success stories and reviewed, editable draft applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
